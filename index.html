@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>document.documentElement.classList.add('js');</script>
+<noscript><style>.loader{display:none !important;}</style></noscript>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Isola Nera — A Clifftop Retreat on the Tyrrhenian Sea</title>
+<meta name="description" content="Isola Nera is a nineteen-suite retreat carved into a black volcanic cliff off Sicily's southern coast. Suites, a fumarole spa, private cove and terraced dining, forty metres above the sea.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="seismo" id="seismo" aria-hidden="true">
+  <svg viewBox="0 0 100 6" preserveAspectRatio="none">
+    <path id="seismoPath" d="M0,3 L100,3" />
+  </svg>
+</div>
+<div class="loader" id="loader">
+  <div class="loader-mark">
+    <span>ISOLA</span><span>NERA</span>
+  </div>
+  <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+</div>
+
+<div class="spotlight" id="spotlight" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-mark">Isola Nera</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">The Island</a>
+      <a href="#suites">Suites</a>
+      <a href="#amenities">Amenities</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#booking" class="nav-cta">Reserve</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-media">
+    <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cddff9?w=1920&q=80&auto=format&fit=crop" alt="Black volcanic cliffs meeting the turquoise Tyrrhenian Sea" class="hero-img" id="heroImg">
+    <div class="hero-scrim"></div>
+  </div>
+  <div class="hero-content">
+    <p class="eyebrow reveal">N 37.02° &nbsp;/&nbsp; E 13.58° &nbsp;— &nbsp;OFF SICILY'S SOUTHERN COAST</p>
+    <h1 class="hero-title reveal">Where the Volcano<br>Meets the <em>Sea</em></h1>
+    <p class="hero-sub reveal">Nineteen suites set into six hundred thousand years of black rock,<br class="br-desktop"> forty metres above the water.</p>
+    <div class="hero-actions reveal">
+      <a href="#booking" class="btn btn-primary"><span>Reserve Your Terrace</span></a>
+      <a href="#about" class="btn btn-ghost"><span>Discover the Island</span></a>
+    </div>
+  </div>
+
+  <div class="booking-float reveal" id="bookingFloat">
+    <p class="bf-label">Check availability</p>
+    <div class="bf-row">
+      <div class="bf-field">
+        <label>Arrival</label>
+        <input type="date" id="bfArrival">
+      </div>
+      <div class="bf-field">
+        <label>Departure</label>
+        <input type="date" id="bfDeparture">
+      </div>
+    </div>
+    <div class="bf-row">
+      <div class="bf-field">
+        <label>Guests</label>
+        <select id="bfGuests"><option>2 Guests</option><option>1 Guest</option><option>3 Guests</option><option>4 Guests</option></select>
+      </div>
+    </div>
+    <button class="btn btn-primary bf-submit" id="bfSubmit"><span>Check Availability</span></button>
+  </div>
+
+  <button class="scroll-cue" id="scrollCue" aria-label="Scroll down">
+    <span class="scroll-cue-line"></span>
+    <span>Scroll</span>
+  </button>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-inner">
+    <div class="about-media reveal-scale">
+      <img src="https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?w=1200&q=80&auto=format&fit=crop" alt="The stone architecture of Isola Nera set into the cliffside" loading="lazy">
+      <div class="about-media-badge">
+        <span class="badge-num">1997</span>
+        <span class="badge-txt">First stone laid<br>by hand</span>
+      </div>
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow reveal">The Island</p>
+      <h2 class="reveal">Born of Fire,<br>Kept by Hand</h2>
+      <p class="reveal">Isola Nera sits on the collapsed rim of an extinct caldera. The rock beneath every suite is the same basalt that cooled here long before Sicily had a name for it. When we built, we quarried nothing — every terrace, step and archway was shaped from stone already loosened by the mountain itself.</p>
+      <p class="reveal">Local masons from the village of Ninfeo spent four years fitting the property into the cliff rather than onto it. What they left behind is less a hotel than a continuation of the geology — nineteen rooms, nine terraces, one grove of two-hundred-year-old olive trees, and a silence you can only get this close to the water.</p>
+      <div class="about-stats reveal">
+        <div><span class="stat-num">19</span><span class="stat-label">Suites &amp; Villas</span></div>
+        <div><span class="stat-num">40m</span><span class="stat-label">Above the sea</span></div>
+        <div><span class="stat-num">4</span><span class="stat-label">Years to build</span></div>
+      </div>
+      <p class="awards reveal">Condé Nast Gold List · Forbes Five-Star · Michelin Key</p>
+    </div>
+  </div>
+</section>
+
+<!-- SUITES -->
+<section class="suites" id="suites">
+  <div class="section-head">
+    <p class="eyebrow reveal">N 37.02° / E 13.58°</p>
+    <h2 class="reveal">Suites &amp; Villas</h2>
+    <p class="section-sub reveal">Four ways to sleep against the rock, each named for what it was carved from.</p>
+  </div>
+
+  <div class="suite-grid">
+    <article class="suite-card reveal-scale">
+      <div class="suite-img"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80&auto=format&fit=crop" alt="Caldera Suite bedroom with sea view" loading="lazy"></div>
+      <div class="suite-body">
+        <div class="suite-top"><h3>Caldera Suite</h3><span class="suite-price">€1,850<small>/ night</small></span></div>
+        <p>The original suite, set directly over the collapsed rim, with a plunge pool cut into the terrace floor.</p>
+        <ul class="suite-amenities">
+          <li>Private plunge pool</li><li>85m² terrace</li><li>Sea-facing bath</li>
+        </ul>
+        <a href="#booking" class="suite-link">Reserve this room →</a>
+      </div>
+    </article>
+
+    <article class="suite-card reveal-scale">
+      <div class="suite-img"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=900&q=80&auto=format&fit=crop" alt="Obsidian Villa infinity pool at dusk" loading="lazy"></div>
+      <div class="suite-body">
+        <div class="suite-top"><h3>Obsidian Villa</h3><span class="suite-price">€2,600<small>/ night</small></span></div>
+        <p>A freestanding villa clad in black basalt, with its own infinity edge facing due west for the sunset.</p>
+        <ul class="suite-amenities">
+          <li>Private infinity pool</li><li>Two bedrooms</li><li>Dedicated butler</li>
+        </ul>
+        <a href="#booking" class="suite-link">Reserve this room →</a>
+      </div>
+    </article>
+
+    <article class="suite-card reveal-scale">
+      <div class="suite-img"><img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=900&q=80&auto=format&fit=crop" alt="Ember Loft interior with warm lighting" loading="lazy"></div>
+      <div class="suite-body">
+        <div class="suite-top"><h3>Ember Loft</h3><span class="suite-price">€1,450<small>/ night</small></span></div>
+        <p>A split-level loft above the old wine grotto, warmed by underfloor stone heating drawn from the mountain.</p>
+        <ul class="suite-amenities">
+          <li>Mezzanine bedroom</li><li>Wood-fired hearth</li><li>Grotto access</li>
+        </ul>
+        <a href="#booking" class="suite-link">Reserve this room →</a>
+      </div>
+    </article>
+
+    <article class="suite-card reveal-scale">
+      <div class="suite-img"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=900&q=80&auto=format&fit=crop" alt="Grotto Room carved into rock" loading="lazy"></div>
+      <div class="suite-body">
+        <div class="suite-top"><h3>Grotto Room</h3><span class="suite-price">€980<small>/ night</small></span></div>
+        <p>Our smallest and oldest room, carved entirely into the rock face with a single window onto the cove.</p>
+        <ul class="suite-amenities">
+          <li>Cove-facing window</li><li>Stone-vaulted ceiling</li><li>King bed</li>
+        </ul>
+        <a href="#booking" class="suite-link">Reserve this room →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- AMENITIES -->
+<section class="amenities" id="amenities">
+  <div class="section-head light">
+    <p class="eyebrow reveal">On the Property</p>
+    <h2 class="reveal">Amenities</h2>
+  </div>
+  <div class="amenity-grid">
+    <div class="amenity-card reveal-scale">
+      <svg class="amenity-icon" viewBox="0 0 48 48"><path d="M24 4c-6 8-10 14-10 20a10 10 0 0020 0c0-6-4-12-10-20z"/></svg>
+      <h3>Fumarole Spa</h3><p>Treatments drawing on the island's own thermal vents.</p>
+    </div>
+    <div class="amenity-card reveal-scale">
+      <svg class="amenity-icon" viewBox="0 0 48 48"><path d="M4 34h40M8 34v-8a8 8 0 0116 0v8M24 34v-4a8 8 0 0116 0v4"/></svg>
+      <h3>Basalt Infinity Pool</h3><p>A single black-tiled edge, poured level with the horizon.</p>
+    </div>
+    <div class="amenity-card reveal-scale">
+      <svg class="amenity-icon" viewBox="0 0 48 48"><path d="M4 40c8-16 12-24 20-24s12 8 20 24"/></svg>
+      <h3>Private Black-Sand Cove</h3><p>Accessible only by the resort's own stone stair.</p>
+    </div>
+    <div class="amenity-card reveal-scale">
+      <svg class="amenity-icon" viewBox="0 0 48 48"><path d="M8 40V16l16-8 16 8v24M8 40h32"/></svg>
+      <h3>Terrazza Restaurant</h3><p>One seating, one view, a menu that changes with the catch.</p>
+    </div>
+    <div class="amenity-card reveal-scale">
+      <svg class="amenity-icon" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/></svg>
+      <h3>Sunrise Yoga Pavilion</h3><p>Open-air, facing east across the water.</p>
+    </div>
+    <div class="amenity-card reveal-scale">
+      <svg class="amenity-icon" viewBox="0 0 48 48"><path d="M12 36l8-24 8 16 8-20"/></svg>
+      <h3>Vulcano Fitness Studio</h3><p>Cut into the old quarry wall, glass-fronted to the sea.</p>
+    </div>
+    <div class="amenity-card reveal-scale">
+      <svg class="amenity-icon" viewBox="0 0 48 48"><circle cx="24" cy="16" r="6"/><path d="M12 40c0-8 5-14 12-14s12 6 12 14"/></svg>
+      <h3>Piccoli Explorers Club</h3><p>Tide-pooling and stargazing for younger guests.</p>
+    </div>
+    <div class="amenity-card reveal-scale">
+      <svg class="amenity-icon" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M24 6v36M6 24h36"/></svg>
+      <h3>Clifftop Helipad</h3><p>Eleven minutes from Palermo, weather permitting.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCES -->
+<section class="experiences" id="experiences">
+  <div class="section-head">
+    <p class="eyebrow reveal">Beyond the Property</p>
+    <h2 class="reveal">Experiences</h2>
+    <p class="section-sub reveal">Curated with people who have lived on this coast their whole lives.</p>
+  </div>
+  <div class="exp-scroll">
+    <div class="exp-track" id="expTrack">
+      <div class="exp-card">
+        <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=700&q=80&auto=format&fit=crop" alt="Sunset sail off the coast" loading="lazy">
+        <h3>Sunset Sail to the Fumaroles</h3><p>A wooden gozzo boat, three hours, one bottle of Etna Bianco.</p>
+      </div>
+      <div class="exp-card">
+        <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=700&q=80&auto=format&fit=crop" alt="Chef's table dinner in the wine grotto" loading="lazy">
+        <h3>Chef's Table in the Wine Grotto</h3><p>Eight seats, one long table, the sommelier's own cellar.</p>
+      </div>
+      <div class="exp-card">
+        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=700&q=80&auto=format&fit=crop" alt="Volcanic wine tasting on terraces" loading="lazy">
+        <h3>Volcanic Wine Tasting</h3><p>Vines grown in ash soil on the island's own southern slope.</p>
+      </div>
+      <div class="exp-card">
+        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=700&q=80&auto=format&fit=crop" alt="Scuba diving at the old caldera wall" loading="lazy">
+        <h3>Reef Dive at the Caldera Wall</h3><p>A drop-off dive along the collapsed rim of the old volcano.</p>
+      </div>
+      <div class="exp-card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700&q=80&auto=format&fit=crop" alt="Walking through terraced olive groves" loading="lazy">
+        <h3>Terraced Olive Grove Walk</h3><p>Two hundred years of trees, guided by our resident botanist.</p>
+      </div>
+      <div class="exp-card">
+        <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=700&q=80&auto=format&fit=crop" alt="Four hands spa ritual treatment room" loading="lazy">
+        <h3>Four-Hands Spa Ritual</h3><p>Ninety minutes, thermal mud drawn that same morning.</p>
+      </div>
+      <div class="exp-card">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80&auto=format&fit=crop" alt="Clifftop picnic set up at dusk" loading="lazy">
+        <h3>Clifftop Picnic at Dusk</h3><p>A single table set on the old watchtower ledge.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="section-head light">
+    <p class="eyebrow reveal">In Frame</p>
+    <h2 class="reveal">Gallery</h2>
+  </div>
+  <div class="masonry" id="masonry">
+    <img src="https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?w=700&q=80&auto=format&fit=crop" alt="Infinity pool overlooking the sea" loading="lazy" class="reveal-scale">
+    <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=700&q=80&auto=format&fit=crop" alt="Private cove beach" loading="lazy" class="reveal-scale">
+    <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=700&q=80&auto=format&fit=crop" alt="Spa treatment room detail" loading="lazy" class="reveal-scale">
+    <img src="https://images.unsplash.com/photo-1519449556851-5720b33024e7?w=700&q=80&auto=format&fit=crop" alt="Aerial view of the coastline" loading="lazy" class="reveal-scale">
+    <img src="https://images.unsplash.com/photo-1522798514-97ceb8c4f1c8?w=700&q=80&auto=format&fit=crop" alt="Resort terrace lit at night" loading="lazy" class="reveal-scale">
+    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=700&q=80&auto=format&fit=crop" alt="Pool aerial with sea beyond" loading="lazy" class="reveal-scale">
+    <img src="https://images.unsplash.com/photo-1573052905904-34ad8c27f0cc?w=700&q=80&auto=format&fit=crop" alt="Poolside terrace overlooking the water" loading="lazy" class="reveal-scale">
+    <img src="https://images.unsplash.com/photo-1499696010180-025ef6e1a8f9?w=700&q=80&auto=format&fit=crop" alt="Table set for dining on the terrace" loading="lazy" class="reveal-scale">
+  </div>
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+    <img src="" alt="" id="lightboxImg">
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="section-head">
+    <p class="eyebrow reveal">Guests</p>
+    <h2 class="reveal">What They Found Here</h2>
+  </div>
+  <div class="testi-wrap">
+    <div class="testi-track" id="testiTrack">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"We have stayed at most of the well-known names in this part of the Mediterranean. Nothing else feels built into the land the way Isola Nera does."</p>
+        <div class="testi-name">Eleanor Voss <span>London, UK</span></div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"The Obsidian Villa's pool at sunset is the single best thirty minutes we've spent on any trip. The staff remembered our anniversary without being told twice."</p>
+        <div class="testi-name">Rahul &amp; Meera Shah <span>Mumbai, India</span></div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"Quiet luxury in the truest sense. No logos, no noise — just stone, sea, and a kitchen that understands restraint."</p>
+        <div class="testi-name">Jonas Bergman <span>Stockholm, Sweden</span></div>
+      </div>
+    </div>
+    <div class="testi-dots" id="testiDots"></div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <div class="booking-inner">
+    <div class="booking-copy">
+      <p class="eyebrow reveal">Reserve</p>
+      <h2 class="reveal">Plan Your Stay</h2>
+      <p class="reveal">Nineteen suites mean nineteen chances to be here at once. Tell us your dates and we'll hold the room that suits you best.</p>
+    </div>
+    <form class="booking-form reveal-scale" id="bookingForm">
+      <div class="bform-grid">
+        <div class="bform-field">
+          <label for="arrival">Arrival</label>
+          <input type="date" id="arrival" required>
+        </div>
+        <div class="bform-field">
+          <label for="departure">Departure</label>
+          <input type="date" id="departure" required>
+        </div>
+        <div class="bform-field">
+          <label for="guests">Guests</label>
+          <select id="guests">
+            <option>1 Guest</option><option selected>2 Guests</option><option>3 Guests</option><option>4 Guests</option>
+          </select>
+        </div>
+        <div class="bform-field">
+          <label for="roomtype">Room Type</label>
+          <select id="roomtype">
+            <option>Caldera Suite</option><option>Obsidian Villa</option><option>Ember Loft</option><option>Grotto Room</option>
+          </select>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary bform-submit"><span>Book Now</span></button>
+      <p class="bform-note" id="bformNote" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="location">
+  <div class="location-inner">
+    <div class="location-copy">
+      <p class="eyebrow reveal">Getting Here</p>
+      <h2 class="reveal">Off the Beaten Coast</h2>
+      <p class="reveal">Isola Nera is reached by private launch from the mainland, or by helicopter directly to the clifftop pad. Either way, the last kilometre is only ever seen from the water.</p>
+      <ul class="location-list reveal">
+        <li><span>Palermo Airport</span><span>40 min by helicopter</span></li>
+        <li><span>Valley of the Temples</span><span>55 min by boat</span></li>
+        <li><span>Mount Etna</span><span>Day-trip by private car &amp; cable car</span></li>
+        <li><span>Aeolian Islands</span><span>Seasonal ferry, 3 hrs</span></li>
+      </ul>
+    </div>
+    <div class="location-map reveal-scale">
+      <svg viewBox="0 0 400 400" class="map-svg">
+        <path class="map-coast" d="M20,300 Q80,260 120,280 T220,260 Q280,240 340,180 Q380,140 380,80" />
+        <circle class="map-pin" cx="120" cy="280" r="6"/>
+        <text class="map-label" x="135" y="285">Isola Nera</text>
+        <circle class="map-pin-sm" cx="340" cy="180" r="4"/>
+        <text class="map-label-sm" x="350" y="184">Palermo</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <p class="footer-mark">Isola Nera</p>
+      <p>A clifftop retreat off Sicily's southern coast.</p>
+    </div>
+    <form class="newsletter" id="newsletterForm">
+      <label for="newsletterEmail">Join the guest list</label>
+      <div class="newsletter-row">
+        <input type="email" id="newsletterEmail" placeholder="you@email.com" required>
+        <button type="submit"><span>Subscribe</span></button>
+      </div>
+    </form>
+  </div>
+  <div class="footer-grid">
+    <div>
+      <h4>Contact</h4>
+      <p>Contrada Ninfeo, Sicily, Italy</p>
+      <p>+39 091 555 0148</p>
+      <p>stay@isolanera.com</p>
+    </div>
+    <div>
+      <h4>Hours</h4>
+      <p>Reception — 24 hours</p>
+      <p>Concierge — 24 hours</p>
+      <p>Terrazza Restaurant — 19:00–23:00</p>
+    </div>
+    <div>
+      <h4>Follow</h4>
+      <p><a href="#">Instagram</a></p>
+      <p><a href="#">Journal</a></p>
+      <p><a href="#">Press Kit</a></p>
+    </div>
+    <div>
+      <h4>Recognition</h4>
+      <p>Condé Nast Gold List</p>
+      <p>Forbes Five-Star, 2025</p>
+      <p>Michelin Key</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Isola Nera. All rights reserved.</p>
+    <p>Privacy · Terms</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
